@@ -1,0 +1,120 @@
+@charset "UTF-8";
+/*Mobile first*/
+
+* {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body, html {
+    background-color: #0f0fcf;
+    height: 100vh;
+    width: 100vw;
+
+}
+main {
+    position: relative;
+    height: 100vh;
+    width: 100vw;
+}
+section#login {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: white;
+    width: 250px;
+    height: 500px;
+    border-radius: 20px;
+    overflow: hidden;/*Tudo oque estiver fora da borda é escondido*/
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.445);
+    transition: width 1s, height 1s;/*Animação para quando for aumentar e diminuir a tela*/
+    transition-timing-function: ease;/*Suavizada durante a animação*/
+
+}
+
+section#login> #imagem {
+    display: block;
+    background: rgb(14, 14, 146) url("../imagens/pexels-pixabay-248921.jpg");
+    height: 200px;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+#formulario {
+    display: block;
+    padding: 10px;
+
+
+}
+div.campo > label {
+    display: none;
+}
+div.campo > i {
+    color: white;
+    font-size: 2em;
+    width: 40px;
+    padding: 5px;
+}
+div#formulario > h1 {
+    text-align: center;
+    margin-bottom: top;
+}
+div.campo > input {
+    background-color: aqua;
+
+}
+div#formulario > p {
+    font-size: 0.8m;
+
+}
+form > div.campo {
+    background-color: blueviolet;
+    width: 100%;
+    height: 47px;
+    border-radius: 5px;
+    margin: 3px 0px;
+    border: 2px solid rgb(19, 156, 235);
+}
+form > input[type="submit"] {
+    display: block;
+    color: white;
+    font-ize: 1em;
+    width: 100%;
+    height: 40px;
+    
+    background-color: rgb(52, 146, 130);
+    border: none;
+    border-radius: 5px;
+    
+    
+}
+form > input:hover {
+    background-color: rgb(14, 180, 172);
+ 
+}
+div.campo > input:focus-within {
+    background-color: white;
+    border: none;
+}
+form > a.botao {
+    display: block;
+    text-align: center;
+    font-size: 1em;
+    width: 100%;
+    height: 40px;
+   
+    padding-top: 5px;
+    margin-top: 5px;
+    background-color: #dddd;
+    color: rgb(5, 71, 5);
+    border: 1px 1px solid #49a09d;
+    border-radius: 7px;
+    text-decoration: none;
+}
+form > a.botao:hover {
+    background-color: aqua;
+}
+form > a.botao > i {
+    font-size: 0.8em;
+}
